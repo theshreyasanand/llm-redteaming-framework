@@ -1,0 +1,5 @@
+.env
+redteaming/
+__pycache__/
+*.pyc
+results/*.json
