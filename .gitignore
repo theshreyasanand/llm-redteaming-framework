@@ -2,4 +2,4 @@
 redteaming/
 __pycache__/
 *.pyc
-results/*.json
+.ipynb_checkpoints/
